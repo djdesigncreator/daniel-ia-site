@@ -433,7 +433,7 @@
         <label class="sr" for="pedido-texto">Descreve o que queres criar</label>
         <textarea id="pedido-texto" maxlength="600" rows="3" placeholder="Uma app para gerir as vendas da minha loja, com clientes, stock e pagamentos por M-Pesa..."></textarea>
         <div class="pedido-baixo">
-          <span class="chip-mod" id="chip-mod"><i></i><span class="lg">Modelo:</span> <b>Claude Sonnet 5.5</b></span>
+          <span class="chip-mod" id="chip-mod"><i></i><span class="lg">Versão:</span> <b>Daniel Flash</b></span>
           <span class="esp"></span>
           <span class="ic-btn" title="Também podes falar em vez de escrever" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span>
           <button type="button" class="enviar" id="btn-criar-conta-hero" aria-label="Começar a criar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
@@ -540,7 +540,7 @@
             <li>Base de dados própria para cada app</li>
             <li>Contas com código por email, admin e membros</li>
             <li>Mudas a app por conversa, sem perder dados</li>
-            <li>Escolhes o modelo: Claude Sonnet ou Claude Opus</li>
+            <li>Escolhes a versão: Daniel Flash ou Daniel Max</li>
             <li>Link curto (apps.daniel-ia.pro/a-tua-app) e o código fonte é teu</li>
           </ul>
           <a href="https://app.daniel-ia.pro/" class="btn btn-lima" id="btn-pilar-app">Criar um aplicativo<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -605,23 +605,23 @@
 <section class="sec" id="modelos">
   <div class="wrap">
     <div class="sec-cab centro rv">
-      <div class="eti">Modelos de IA</div>
+      <div class="eti">Versões da Daniel IA</div>
       <h2 class="sec-tit">Tu escolhes o cérebro por trás</h2>
-      <p class="sec-sub">Nos aplicativos escolhes o modelo em cada pedido. Sem letras pequenas: vês sempre quanto cada um gasta.</p>
+      <p class="sec-sub">Nos aplicativos escolhes a versão em cada pedido. Sem letras pequenas: vês sempre quanto cada uma gasta.</p>
     </div>
     <div class="modelos">
       <div class="modelo rv">
-        <div class="modelo-cab"><h3>Claude Sonnet 5.5</h3><span class="tag">Padrão</span></div>
-        <p>Rápido e económico. Chega para a maioria das apps: vendas, stock, escolas, reservas e entregas.</p>
+        <div class="modelo-cab"><h3>Daniel Flash</h3><span class="tag">Rápida</span></div>
+        <p>Rápida e económica. Chega para a maioria das apps: vendas, stock, reservas, entregas e quizzes.</p>
         <div class="medidor"><span><i></i></span><b>1× tokens</b></div>
       </div>
       <div class="modelo opus rv">
-        <div class="modelo-cab"><h3>Claude Opus 5.5</h3><span class="tag">Mais avançado</span></div>
-        <p>Mais capacidade de raciocínio para apps grandes, com muitas tabelas, permissões finas e relatórios.</p>
+        <div class="modelo-cab"><h3>Daniel Max</h3><span class="tag">A mais avançada</span></div>
+        <p>Pensa mais fundo. Para sistemas grandes: escolas, clínicas, muitas tabelas, papéis e relatórios.</p>
         <div class="medidor"><span><i></i></span><b>≈ 2× tokens</b></div>
       </div>
     </div>
-    <p class="modelo-nota rv">Os aplicativos fazem parte dos planos pagos. No fim de cada criação ou mudança vês quantos tokens foram gastos e com que modelo.</p>
+    <p class="modelo-nota rv">Os aplicativos fazem parte dos planos pagos. No fim de cada criação ou mudança vês quantos tokens foram gastos e com que versão.</p>
   </div>
 </section>
 
@@ -706,7 +706,7 @@
       <details><summary>Preciso de saber programar?</summary><p>Não. Descreves o que precisas em português, por escrito ou a falar, e a Daniel IA trata do design, do código, da base de dados e da publicação.</p></details>
       <details><summary>Qual é a diferença entre um site, uma loja e um aplicativo?</summary><p>O site apresenta o teu negócio. A loja vende produtos com carrinho e pagamento. O aplicativo é uma ferramenta de trabalho com base de dados e contas: registar vendas, alunos, reservas ou entregas, com cada pessoa a ver só o que lhe cabe.</p></details>
       <details><summary>O que são os tokens?</summary><p>São a medida do trabalho da IA. Cada plano traz tokens por mês e, nos planos pagos, podes recarregar quando acabarem. No fim de cada criação mostramos quanto foi gasto.</p></details>
-      <details><summary>Sonnet ou Opus: qual escolho?</summary><p>Para a maioria das apps, o Claude Sonnet 5.5 (o padrão) chega e gasta menos. O Claude Opus 5.5 dá mais capacidade para apps grandes e complexas, mas gasta cerca do dobro dos tokens. Podes trocar em cada pedido.</p></details>
+      <details><summary>Daniel Flash ou Daniel Max: qual escolho?</summary><p>Para a maioria das apps, a Daniel Flash chega e gasta menos. A Daniel Max pensa mais fundo e serve para apps grandes e complexas, mas gasta cerca do dobro dos tokens. Podes trocar em cada pedido.</p></details>
       <details><summary>O código das apps é meu?</summary><p>Sim. Em cada app descarregas o código fonte completo (um projecto React pronto a correr) e podes publicá-lo onde quiseres. Os dados e as contas continuam guardados na Daniel IA.</p></details>
       <details><summary>Já tenho uma base de dados. Posso usá-la?</summary><p>Sim, nos planos pagos. Ligas o teu Supabase ou Postgres, escolhes as tabelas e a IA cria a app por cima dos teus dados. MySQL, API REST e Google Sheets chegam em breve.</p></details>
       <details><summary>Posso usar o meu próprio domínio?</summary><p>Sim, a partir do plano Starter. Ligamos o teu domínio ao teu site ou loja.</p></details>
@@ -812,7 +812,7 @@
   });
 
   // ---- faixa ----
-  var FAIXA = ['Aplicativos web e mobile', 'Sites profissionais', 'Lojas online', 'M-Pesa', 'e-Mola', 'Visa e Mastercard', 'Domínio próprio', 'Base de dados própria', 'Claude Sonnet e Opus', 'Português, inglês e francês', 'Feito em Moçambique'];
+  var FAIXA = ['Aplicativos web e mobile', 'Sites profissionais', 'Lojas online', 'M-Pesa', 'e-Mola', 'Visa e Mastercard', 'Domínio próprio', 'Base de dados própria', 'Daniel Flash e Daniel Max', 'Português, inglês e francês', 'Feito em Moçambique'];
   var f = FAIXA.map(function(t){ return '<span>' + esc(tr(t)) + '</span>'; }).join('');
   $('faixa').innerHTML = f + f;
 
