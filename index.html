@@ -348,6 +348,20 @@
   .plano .lista-v li.nao{color:var(--dim-2);}
   .plano .lista-v li.nao::before{background:rgba(255,255,255,.05) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237C6E8F' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M7 12h10'/%3E%3C/svg%3E") center/11px no-repeat;}
   .plano .btn{width:100%;margin-top:auto;}
+  .ao-kz{display:flex;align-items:center;gap:8px;margin:-10px 0 16px;color:var(--dim);font:600 13px var(--body);}
+  .ao-kz b{color:var(--text);font-weight:800;}
+  .ao-band{flex:0 0 auto;width:22px;height:15px;border-radius:3px;position:relative;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.25);background:linear-gradient(#CE1126 0 50%,#000 50% 100%);}
+  .ao-band::after{content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;background:#F9D616;clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);}
+  .angola{margin-top:18px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:22px;align-items:center;padding:24px 26px;border-radius:24px;border:1px solid var(--line-2);
+    background:radial-gradient(520px 200px at 0% 0%,rgba(180,240,43,.10),transparent 70%),rgba(255,255,255,.025);}
+  .angola .ao-band{width:54px;height:36px;border-radius:7px;}
+  .angola .ao-band::after{width:16px;height:16px;margin:-8px 0 0 -8px;}
+  .angola h3{margin:0 0 6px;font:800 22px/1.2 var(--display);letter-spacing:-.02em;}
+  .angola p{margin:0;color:var(--dim);font-size:15px;line-height:1.55;}
+  .angola p b{color:var(--text);}
+  .angola .chips-ao{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;}
+  .angola .chips-ao span{font:700 12.5px var(--body);padding:6px 11px;border-radius:999px;border:1px solid var(--line-2);color:var(--text);}
+  @media (max-width:760px){.angola{grid-template-columns:1fr;gap:14px;padding:22px 20px;}.angola .btn{justify-self:start;}}
   @media (max-width:1000px){.planos{grid-template-columns:1fr 1fr;}}
   @media (max-width:560px){.planos{grid-template-columns:1fr;}}
 
@@ -663,7 +677,7 @@
     <div class="sec-cab centro rv">
       <div class="eti">Planos</div>
       <h2 class="sec-tit">Começa grátis. Cresce quando precisares.</h2>
-      <p class="sec-sub">Preços em Metical, sem surpresas. Cancela quando quiseres.</p>
+      <p class="sec-sub">Preços em Metical, sem surpresas. Em Angola, pagas em kwanzas. Cancela quando quiseres.</p>
     </div>
     <div class="planos">
       <div class="plano rv">
@@ -675,6 +689,7 @@
       <div class="plano rv">
         <h3>Starter</h3><div class="p-sub">Para quem já vende a sério</div>
         <div class="preco"><b>500</b><span>MZN/mês</span></div>
+        <div class="ao-kz"><span class="ao-band" aria-hidden="true"></span><span>ou <b>7 182 Kz</b> em Angola</span></div>
         <ul class="lista-v"><li>5 sites</li><li>120 000 tokens de IA/mês</li><li>Aplicativos com IA</li><li>Domínio próprio</li><li>Sem marca de água</li></ul>
         <a href="https://app.daniel-ia.pro/" class="btn btn-vidro" id="btn-plano-starter">Escolher Starter</a>
       </div>
@@ -682,15 +697,26 @@
         <span class="pop">Mais popular</span>
         <h3>Pro</h3><div class="p-sub">Para negócios em crescimento</div>
         <div class="preco"><b>1200</b><span>MZN/mês</span></div>
+        <div class="ao-kz"><span class="ao-band" aria-hidden="true"></span><span>ou <b>17 238 Kz</b> em Angola</span></div>
         <ul class="lista-v"><li>10 sites</li><li>300 000 tokens de IA/mês</li><li>Aplicativos com IA</li><li>Domínio próprio</li><li>1 colaborador</li></ul>
         <a href="https://app.daniel-ia.pro/" class="btn btn-lima" id="btn-plano-pro">Escolher Pro</a>
       </div>
       <div class="plano rv">
         <h3>Business</h3><div class="p-sub">Para equipas e várias marcas</div>
         <div class="preco"><b>2500</b><span>MZN/mês</span></div>
+        <div class="ao-kz"><span class="ao-band" aria-hidden="true"></span><span>ou <b>35 912 Kz</b> em Angola</span></div>
         <ul class="lista-v"><li>25 sites</li><li>600 000 tokens de IA/mês</li><li>Aplicativos com IA</li><li>Domínio próprio</li><li>3 colaboradores</li></ul>
         <a href="https://app.daniel-ia.pro/" class="btn btn-vidro" id="btn-plano-business">Escolher Business</a>
       </div>
+    </div>
+    <div class="angola rv" id="angola">
+      <span class="ao-band" aria-hidden="true"></span>
+      <div>
+        <h3>Agora também podes assinar a partir de Angola</h3>
+        <p>Pagas em <b>kwanzas</b>, com <b>Multicaixa Express</b> ou <b>Referência</b>, sem precisar de cartão internacional. O pagamento abre dentro da Daniel IA e o plano fica activo logo a seguir.</p>
+        <div class="chips-ao"><span>Multicaixa Express</span><span>Pagamento por Referência</span><span>Preços em Kz</span></div>
+      </div>
+      <a href="https://app.daniel-ia.pro/planos/" class="btn btn-lima" id="btn-angola">Assinar a partir de Angola</a>
     </div>
   </div>
 </section>
@@ -705,6 +731,7 @@
     <div class="faq rv">
       <details><summary>Preciso de saber programar?</summary><p>Não. Descreves o que precisas em português, por escrito ou a falar, e a Daniel IA trata do design, do código, da base de dados e da publicação.</p></details>
       <details><summary>Qual é a diferença entre um site, uma loja e um aplicativo?</summary><p>O site apresenta o teu negócio. A loja vende produtos com carrinho e pagamento. O aplicativo é uma ferramenta de trabalho com base de dados e contas: registar vendas, alunos, reservas ou entregas, com cada pessoa a ver só o que lhe cabe.</p></details>
+      <details><summary>Posso assinar a partir de Angola?</summary><p>Sim. Na página Planos escolhes o plano e carregas em "Pagar a partir de Angola". Pagas em kwanzas, com Multicaixa Express ou Referência, sem sair da Daniel IA. Usa no pagamento o mesmo email da tua conta: é por ele que o plano entra na tua conta, logo a seguir.</p></details>
       <details><summary>O que são os tokens?</summary><p>São a medida do trabalho da IA. Cada plano traz tokens por mês e, nos planos pagos, podes recarregar quando acabarem. No fim de cada criação mostramos quanto foi gasto.</p></details>
       <details><summary>Daniel Flash ou Daniel Max: qual escolho?</summary><p>Para a maioria das apps, a Daniel Flash chega e gasta menos. A Daniel Max pensa mais fundo e serve para apps grandes e complexas, mas gasta cerca do dobro dos tokens. Podes trocar em cada pedido.</p></details>
       <details><summary>O código das apps é meu?</summary><p>Sim. Em cada app descarregas o código fonte completo (um projecto React pronto a correr) e podes publicá-lo onde quiseres. Os dados e as contas continuam guardados na Daniel IA.</p></details>
